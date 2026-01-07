@@ -1,0 +1,10 @@
+# No external dependencies required!
+# This project uses only Python standard library modules:
+# - pathlib
+# - shutil
+# - argparse
+# - collections
+# - os
+# - sys
+
+# Python 3.6+ is required
